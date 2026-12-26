@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>शुभम संग वाणी</title>
+<meta name="claude:search" content="A Hindi wedding invitation for Shubham and Vani. Swipe down to open the doors, see a 2D cartoon couple exchanging garlands, a countdown, the event schedule and the venue.">
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffe9f0;--ink:#5c2440;--wine:#b0265f;--gold:#d99a2b;--leaf:#8a3b6b;--card:#fff7fa;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,sans-serif;text-align:center;overflow-x:hidden}
+h1,h2,h3{font-family:'Yatra One',serif;font-weight:400;line-height:1.3;color:var(--wine)}
+section{max-width:560px;margin:auto;padding:44px 20px}
+h1{font-size:clamp(2.8rem,14vw,4.6rem)}h2{font-size:2rem;margin-bottom:16px}h3{font-size:1.4rem}
+#gate{position:fixed;inset:0;z-index:9;perspective:1400px;touch-action:none;cursor:pointer;transition:visibility 0s 2s}
+.door{position:absolute;top:0;bottom:0;width:50%;background:repeating-linear-gradient(90deg,#0000 0 30px,#fff6 30px 32px),#f7b6cb;border:10px solid #d99a2b;box-shadow:inset 0 0 0 8px #f7b6cb,inset 0 0 0 11px #d99a2b;transition:transform 1.9s cubic-bezier(.7,0,.25,1)}
+.l{left:0;transform-origin:left}.r{right:0;transform-origin:right}
+.door:after{content:'';position:absolute;top:50%;width:26px;height:26px;border-radius:50%;border:5px solid #b8791a}
+.l:after{right:16px}.r:after{left:16px}
+.plate{position:absolute;left:50%;top:44%;translate:-50% -50%;width:min(78vw,340px);padding:56px 12px 34px;border-radius:200px 200px 16px 16px;background:#fff7fa;color:#a3205a;border:4px double #d99a2b;transition:opacity .5s,scale .5s}
+.plate h2{color:#a3205a;font-size:2.6rem}
+.hint{position:absolute;bottom:calc(36px + env(safe-area-inset-bottom,0px));width:100%;color:#8c1d4d;font-weight:600;animation:bob 1.4s infinite}
+@keyframes bob{50%{transform:translateY(10px)}}
+.open{visibility:hidden}.open .l{transform:rotateY(-105deg)}.open .r{transform:rotateY(105deg)}.open .plate,.open .hint{opacity:0;scale:1.3}
+#stage svg{width:100%;height:auto;display:block}
+#stage g,#stage text{transform-box:view-box}
+.play .groom{animation:inL 5s linear both}.play .bride{animation:inR 5s linear both}
+@keyframes inL{from{transform:translateX(-230px)}}@keyframes inR{from{transform:translateX(230px)}}
+.play .step{animation:step .5s ease-in-out 10 alternate}
+@keyframes step{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+.play .g1{animation:g1 2.2s 5.5s ease-in-out both}.play .g2{animation:g2 2.2s 8s ease-in-out both}
+.g1{transform:translate(270px,252px)}.g2{transform:translate(130px,252px)}
+@keyframes g1{0%{transform:translate(168px,295px)}50%{transform:translate(222px,110px)}100%{transform:translate(270px,252px)}}
+@keyframes g2{0%{transform:translate(232px,295px)}50%{transform:translate(178px,110px)}100%{transform:translate(130px,252px)}}
+.play .flower{animation:pop .6s both}@keyframes pop{from{opacity:0}}
+.heart{opacity:0;font-size:26px}.play .heart{animation:rise 4s 10s infinite}
+@keyframes rise{0%{opacity:0;transform:translateY(0)}20%{opacity:1}100%{opacity:0;transform:translateY(-150px)}}
+.play .names{animation:pop 2s 11s both}
+.eye{animation:blink 4s infinite;transform-box:fill-box!important;transform-origin:center}
+@keyframes blink{96%{transform:scaleY(.1)}}
+@media(prefers-reduced-motion:reduce){#stage *{animation:none!important}}
+#count{display:flex;justify-content:center;gap:10px}
+#count div{background:var(--card);border-bottom:4px solid var(--gold);border-radius:14px;padding:8px 0;width:72px}
+#count b{display:block;font-size:1.7rem;color:var(--wine)}
+.day{background:var(--card);border:2px solid var(--gold);border-radius:90px 90px 18px 18px;padding:34px 16px 20px;margin-bottom:18px}
+.day h3{color:var(--leaf)}
+a.btn{display:inline-block;margin:8px 4px;padding:10px 22px;border-radius:40px;background:#b0265f;color:#fff;text-decoration:none;font-weight:600}
+.petal{position:fixed;top:-20px;width:11px;height:15px;border-radius:80% 0;pointer-events:none;z-index:5;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(540deg)}}
+@media(prefers-reduced-motion:reduce){.petal{display:none}.hint{animation:none}}
+
+.toran{display:flex;justify-content:space-around;overflow:hidden;font-size:26px}
+.toran i{font-style:normal;transform-origin:top;animation:swing 2.4s ease-in-out infinite alternate}
+.toran i:nth-child(even){animation-delay:-1.2s}
+@keyframes swing{from{transform:rotate(-16deg)}to{transform:rotate(16deg)}}
+.scene{min-height:70vh;display:flex;flex-direction:column;justify-content:center;gap:20px}
+.road{overflow:hidden;white-space:nowrap;border-bottom:5px dashed var(--gold);font-size:52px}
+.road div{display:inline-block;animation:march 12s linear infinite}
+.road span{display:inline-block;margin:0 8px;animation:bob .7s ease-in-out infinite alternate}
+@keyframes march{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
+.icon{font-size:52px;animation:bob 1.6s ease-in-out infinite}
+.date{display:flex;justify-content:center;gap:14px}
+.date b{font:2.2rem 'Yatra One';width:92px;height:92px;line-height:92px;border-radius:50%;background:var(--card);border:4px double var(--gold);animation:flip 4s ease-in-out infinite}
+.date b:nth-child(2){animation-delay:.3s}.date b:nth-child(3){animation-delay:.6s}
+@keyframes flip{0%,70%{transform:none}85%{transform:rotateY(180deg)}100%{transform:rotateY(360deg)}}
+.ring{font-size:90px;animation:beat 1.2s ease-in-out infinite}@keyframes beat{30%{scale:1.2}}
+.diya{font-size:40px;display:inline-block;margin:6px;animation:glow 1s ease-in-out infinite alternate}
+@keyframes glow{to{filter:drop-shadow(0 0 14px #ffa000)}}
+.rv{opacity:0;transform:translateY(60px) scale(.85);transition:1s cubic-bezier(.2,1.4,.4,1)}.rv.in{opacity:1;transform:none}.ring.rv,.date.rv{transition-duration:1.2s}
+@media(prefers-reduced-motion:reduce){body *{animation:none!important}.rv{opacity:1;transform:none;transition:none}}
+.scroll{display:block;width:min(100%,330px);margin:auto;background:none;border:0;cursor:pointer;font:inherit;color:#4a2a12}
+.scroll>span{display:block}
+.rod{position:relative;z-index:1;height:26px;border-radius:13px;background:linear-gradient(#c28a4a,#7a4a1e 55%,#4e2c0e);box-shadow:0 5px 10px #0004}
+.rod:before,.rod:after{content:'';position:absolute;top:-4px;width:18px;height:34px;border-radius:9px;background:radial-gradient(circle at 35% 30%,#ffe29a,#a86f14)}
+.rod:before{left:-10px}.rod:after{right:-10px}
+.paper{height:14px;margin:-4px 14px;overflow:hidden;background:radial-gradient(ellipse,#fbeccb 45%,#dfbd7e);box-shadow:inset 12px 0 16px -10px #7a4a1e,inset -12px 0 16px -10px #7a4a1e;transition:height 2.2s cubic-bezier(.6,0,.3,1)}
+.unrolled .paper{height:360px}
+.ink{display:flex;flex-direction:column;align-items:center;justify-content:center;height:352px;font:1.3rem 'Yatra One',serif}
+.ink>*{opacity:0;filter:blur(6px);transition:opacity .8s,filter .8s}
+.unrolled .ink>*{opacity:1;filter:none}
+.ink strong{font:6rem/1.15 'Yatra One',serif;color:#8c1d2f}
+.unrolled .ink>:nth-child(1){transition-delay:.7s}.unrolled .ink>:nth-child(2){transition-delay:1.1s}.unrolled .ink>:nth-child(3){transition-delay:1.6s}.unrolled .ink>:nth-child(4){transition-delay:2s}.unrolled .ink>:nth-child(5){transition-delay:2.3s}.unrolled .ink>:nth-child(6){transition-delay:2.6s}
+.seal{width:66px;height:66px;line-height:66px;margin-top:8px;border-radius:50%;background:#9e1b32;color:#ffe3a3;font-size:1rem;box-shadow:0 0 0 4px #7d1327}
+.scroll .tap{margin-top:14px;font-weight:600;color:#b0265f}
+</style>
+</head>
+<body>
+<div id="gate" role="button" tabindex="0" aria-label="निमंत्रण खोलें">
+ <div class="door l"></div><div class="door r"></div>
+ <div class="plate"><p>॥ श्री महावीराय नमः ॥</p><h2>शुभम<br>संग<br>वाणी</h2><p>शुभ विवाह</p></div>
+ <p class="hint">नीचे स्वाइप करें या टैप करें<br>⌄</p>
+</div>
+
+<section>
+ <p>॥ श्री महावीराय नमः ॥<br>मंगलं भगवान वीरो, मंगलं गौतमो गणी ।<br>मंगलं कुन्दकुन्दाद्यो, जैन धर्मोऽस्तु मंगलम् ॥</p>
+ <h1>शुभम<br>संग<br>वाणी</h1>
+ <div id="stage" role="img" aria-label="शुभम और वाणी की जयमाला"><svg viewBox="0 0 400 440"><circle class="flower" style="animation-delay:0.0s" cx="18" cy="200" r="13" fill="#f06292"/><circle class="flower" style="animation-delay:0.25s" cx="21" cy="170" r="13" fill="#ffb74d"/><circle class="flower" style="animation-delay:0.5s" cx="29" cy="142" r="13" fill="#f8bbd0"/><circle class="flower" style="animation-delay:0.75s" cx="42" cy="115" r="13" fill="#f06292"/><circle class="flower" style="animation-delay:1.0s" cx="61" cy="91" r="13" fill="#ffb74d"/><circle class="flower" style="animation-delay:1.25s" cx="83" cy="70" r="13" fill="#f8bbd0"/><circle class="flower" style="animation-delay:1.5s" cx="109" cy="53" r="13" fill="#f06292"/><circle class="flower" style="animation-delay:1.75s" cx="138" cy="40" r="13" fill="#ffb74d"/><circle class="flower" style="animation-delay:2.0s" cx="168" cy="33" r="13" fill="#f8bbd0"/><circle class="flower" style="animation-delay:2.25s" cx="200" cy="30" r="13" fill="#f06292"/><circle class="flower" style="animation-delay:2.5s" cx="232" cy="33" r="13" fill="#ffb74d"/><circle class="flower" style="animation-delay:2.75s" cx="262" cy="40" r="13" fill="#f8bbd0"/><circle class="flower" style="animation-delay:3.0s" cx="291" cy="53" r="13" fill="#f06292"/><circle class="flower" style="animation-delay:3.25s" cx="317" cy="70" r="13" fill="#ffb74d"/><circle class="flower" style="animation-delay:3.5s" cx="339" cy="91" r="13" fill="#f8bbd0"/><circle class="flower" style="animation-delay:3.75s" cx="358" cy="115" r="13" fill="#f06292"/><circle class="flower" style="animation-delay:4.0s" cx="371" cy="142" r="13" fill="#ffb74d"/><circle class="flower" style="animation-delay:4.25s" cx="379" cy="170" r="13" fill="#f8bbd0"/><circle class="flower" style="animation-delay:4.5s" cx="382" cy="200" r="13" fill="#f06292"/><path d="M18 200v190M382 200v190" stroke="#d99a2b" stroke-width="7"/><ellipse cx="200" cy="390" rx="190" ry="14" fill="#f7b6cb"/><g class="groom"><g transform="translate(130 0)"><g class="step"><path d="M-22 320h16v60h-16zM6 320h16v60H6z" fill="#fff"/><path d="M-30 378h26v10h-30zM4 378h26l4 10H4z" fill="#b0265f"/><path d="M-30 224q30-14 60 0l10 112h-80z" fill="#fff1d6" stroke="#d99a2b" stroke-width="3"/><path d="M-28 232l-20 62 30 6M28 232l20 62-30 6" fill="none" stroke="#f3ddb0" stroke-width="13" stroke-linecap="round"/><path d="M-24 228q34 30 46 100" fill="none" stroke="#e75c8d" stroke-width="10"/><circle cy="178" r="42" fill="#f6c6a0"/><g fill="#3a1c14"><ellipse class="eye" cx="-15" cy="178" rx="5" ry="7"/><ellipse class="eye" cx="15" cy="178" rx="5" ry="7"/></g><g fill="#f48aa0" opacity=".6"><circle cx="-26" cy="192" r="7"/><circle cx="26" cy="192" r="7"/></g><path d="M-11 196q11 11 22 0" fill="none" stroke="#a5304a" stroke-width="3" stroke-linecap="round"/><path d="M-44 165q0-55 44-55t44 55q-44-24-88 0z" fill="#d6336c"/><path d="M-42 158q42-22 84 0" fill="none" stroke="#d99a2b" stroke-width="5"/><circle cy="139" r="7" fill="#ffd36b"/><path d="M0 134q-10-32 12-40 4 24-12 40" fill="#fff"/></g></g></g><g class="bride"><g transform="translate(270 0)"><g class="step"><path d="M-46 170q0-66 46-66t46 66l12 130h-116z" fill="#f48fb1"/><path d="M-24 270h48l42 116H-66z" fill="#d6336c"/><path d="M-62 374H62M-44 326h88" stroke="#ffd36b" stroke-width="6" stroke-dasharray="3 7" fill="none"/><path d="M-27 222h54l-3 52h-48z" fill="#e75c8d"/><path d="M-26 230l-20 55 30 12M26 230l20 55-30 12" fill="none" stroke="#f6c6a0" stroke-width="10" stroke-linecap="round"/><circle cy="178" r="42" fill="#f6c6a0"/><g fill="#3a1c14"><ellipse class="eye" cx="-15" cy="178" rx="5" ry="7"/><ellipse class="eye" cx="15" cy="178" rx="5" ry="7"/></g><g fill="#f48aa0" opacity=".6"><circle cx="-26" cy="192" r="7"/><circle cx="26" cy="192" r="7"/></g><path d="M-11 196q11 11 22 0" fill="none" stroke="#a5304a" stroke-width="3" stroke-linecap="round"/><path d="M-42 175q0-42 42-40 42-2 42 40-30-8-42-30-12 22-42 30" fill="#3a1c14"/><path d="M0 138v18" stroke="#d99a2b" stroke-width="3"/><circle cy="159" r="5" fill="#d99a2b"/><circle cy="169" r="3" fill="#c4163f"/><g fill="#d99a2b"><circle cx="-43" cy="195" r="6"/><circle cx="43" cy="195" r="6"/></g></g></g></g><g class="g1"><ellipse rx="25" ry="34" fill="none" stroke="#e0366f" stroke-width="11" stroke-linecap="round" stroke-dasharray="1 10"/></g><g class="g2"><ellipse rx="25" ry="34" fill="none" stroke="#ff9f1c" stroke-width="11" stroke-linecap="round" stroke-dasharray="1 10"/></g><text class="heart" style="animation-delay:10.0s" x="185" y="200" fill="#e0366f">♥</text><text class="heart" style="animation-delay:10.8s" x="70" y="200" fill="#e0366f">♥</text><text class="heart" style="animation-delay:11.6s" x="310" y="200" fill="#e0366f">♥</text><text class="heart" style="animation-delay:12.4s" x="200" y="200" fill="#e0366f">♥</text><text class="heart" style="animation-delay:13.2s" x="110" y="200" fill="#e0366f">♥</text><text class="names" x="200" y="430" text-anchor="middle" font-family="Yatra One" font-size="28" fill="#b0265f">शुभम ♥ वाणी</text></svg></div>
+ <a class="btn" href="#" id="again">जयमाला फिर देखें</a>
+ <p>#EKSHUBHSIVANI</p>
+</section>
+
+<div class="toran" aria-hidden="true"><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i></div><section class="scene"><div class="ring" aria-hidden="true">💍</div><h2>शुभ विवाह</h2><button class="scroll" aria-expanded="false" onclick="if(!this.classList.contains('unrolled')){this.classList.add('unrolled');this.setAttribute('aria-expanded','true');document.getElementById('shower').click()}else{this.classList.remove('unrolled');this.setAttribute('aria-expanded','false')}"><span class="rod"></span><span class="paper"><span class="ink"><span>॥ शुभ मुहूर्त ॥</span><span>बुधवार</span><strong>27</strong><span>जनवरी 2027</span><span>बिलासपुर</span><span class="seal">शु♥वा</span></span></span><span class="rod"></span><span class="tap">तारीख देखने के लिए पत्र खोलें</span></button></section>
+<section>
+ <h2>शुभ घड़ी में बस</h2>
+ <div id="count"></div>
+</section>
+
+<section>
+ <p>जब कृपा प्रभु की होती है, संयोग स्वयं जुड़ जाते हैं,<br>अपनों के स्वागत करने का, अवसर यूँ ही मिल जाते हैं ।</p><br>
+ <p><b>स्नेही स्वजन,</b><br>वीर प्रभु, परमपिता परमेश्वर की असीम अनुकम्पा एवं पूर्वजों के आशीर्वाद से हमारे यहां</p><br>
+ <h3>आयुष्मान शुभम</h3>
+ <p>सुपौत्र : श्रीमती सरोज-कीर्तिशेष देवेन्द्र जैन<br>सुपुत्र : श्रीमती मीना-संजय जैन<br>यदुनंदन नगर तिफरा, बिलासपुर (छ.ग.)</p><br>
+ <h3>आयुष्मति वाणी</h3>
+ <p>सुपौत्री : श्रीमती उर्मिला-श्री अजीत कुमार जैन<br>सुपुत्री : श्रीमती रेखा-श्री जितेन्द्र कुमार जैन<br>ग्वालियर (म.प्र.)</p><br>
+ <p>के परिणय सूत्र बंधन की स्नेहभरी मधुर बेला पर आयोजित मांगलिक कार्यक्रमों में आप सहपरिवार पधारकर हमें अनुग्रहीत करें ।</p>
+</section>
+
+<section>
+ <h2>मांगलिक कार्यक्रम</h2>
+ <div class="day"><div class="icon" aria-hidden="true">🛕 🌿</div><h3>सोमवार, 25 जनवरी</h3><p>देव दर्शन, सुबह 9 बजे<br>मेंहदी</p></div>
+ <div class="day"><div class="icon" aria-hidden="true">💛 💍</div><h3>मंगलवार, 26 जनवरी</h3><p>हल्दी के रंग, दोपहर 12.30 बजे से<br>सगाई, सायं 6 बजे</p></div>
+ <div class="day"><div class="icon" aria-hidden="true">🐎 🔥</div><h3>बुधवार, 27 जनवरी</h3><p>बारात निकासी, सुबह 10 बजे<br>फेरे, दोपहर 2 बजे<br>पाणिग्रहण (शुभ लग्न में)<br><b>स्नेह संध्या एवं व्यंजनों की बगिया</b><br>सायं 5 बजे से आपके आगमन तक</p></div>
+ <h3>मण्डपम मैरिज रिसॉर्ट</h3>
+ <p>हाईटेक बस स्टैण्ड, रायपुर रोड तिफरा, बिलासपुर (छ.ग.)</p>
+ <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Mandapam+Marriage+Resort+Tifra+Bilaspur">रास्ता देखें</a>
+ <p>कृपया गृहलक्ष्मी का निमंत्रण भी इसी पत्रिका द्वारा स्वीकार करें ।</p>
+</section>
+
+<section class="scene"><h2>बारात चली</h2><div class="road" aria-hidden="true"><div><span>🎺</span><span>🥁</span><span>💃</span><span>🕺</span><span>🐎</span><span>🤵</span><span>🎉</span><span>🎆</span></div></div><p>भैया की शादी में धूम मचायेंगे</p></section>
+<div class="toran" aria-hidden="true"><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i></div><section>
+ <h2>स्वागतोत्सुक</h2>
+ <p>सुभाष जैन, नागपुर (मामा)<br>किशोर-निर्मला जैन, जबलपुर (मौसा-मौसी)<br>श्रीमती विनिशा-सौरव जैन (भाभी-भैया)<br>श्रीमती मानसी-रिषभ जैन (बहन-बहनोई)<br>श्रीमती समृद्धि-प्रतीक जैन (बहन-बहनोई)<br>श्रीमती नेहा-रिषभ सवाने (भाभी-भैया)</p><br>
+ <h2>दर्शनाभिलाषी</h2>
+ <p>श्रीमती सरोज जैन (दादी)<br>श्रीमती मनीषा-नीरज जैन (चाचा-चाची)<br>श्रीमती विजेता-जितेन्द्र जैन (चाचा-चाची)<br>श्रीमती संगीता-दीपक सवाने (बुआ-फूफा)<br>श्रीमती प्रियंका-नितीन जैन (बुआ-फूफा)</p><br>
+ <h2>चुलबुल पार्टी</h2>
+ <p>तैयार है घोड़ा खड़े है बराती, चले है भैया लेने हमारी भाभी<br>नाचेंगे गायेंगे डोल बजायेंगे, भैया की शादी में धूम मचायेंगे<br><b>अमन, संकेत, प्रणीत, वीरम, अनिकेत, अंतरा, वेदिका, जीनल, तक्षु, अद्यान</b></p><br>
+ <h3>विनीत : श्रीमती मीना-संजय जैन</h3>
+ <a class="btn" href="tel:+919039904030">9039904030</a><a class="btn" href="tel:+917999255055">7999255055</a>
+</section>
+
+<section class="scene"><h2>आपकी प्रतीक्षा में</h2><div aria-hidden="true"><span class="diya">🪔</span><span class="diya">🪔</span><span class="diya">🪔</span><span class="diya">🪔</span><span class="diya">🪔</span></div><h1>शुभम<br>♥<br>वाणी</h1><p>जैन परिवार का स्नेह निमंत्रण</p><p><a class="btn" href="#" id="shower">फूल बरसाएँ 🌸</a></p></section>
+<div class="toran" aria-hidden="true"><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i><i>🌸</i><i>🌼</i></div>
+<script>
+const gate=document.getElementById('gate'),root=document.documentElement;
+let y0=null;
+function open(){if(gate.classList.contains('open'))return;gate.classList.add('open');setTimeout(()=>{play();document.getElementById('stage').scrollIntoView({behavior:'smooth',block:'center'})},1400);root.style.overflow=''}
+root.style.overflow='hidden';
+gate.onclick=open;
+gate.onkeydown=e=>{if(['Enter',' ','ArrowDown'].includes(e.key)){e.preventDefault();open()}};
+gate.onpointerdown=e=>y0=e.clientY;
+gate.onpointermove=e=>{if(y0!==null&&e.clientY-y0>50)open()};
+gate.onwheel=open;
+
+function tick(){
+ let s=Math.max(0,(new Date('2027-01-27T10:00:00+05:30')-Date.now())/1000|0);
+ const v=[s/86400,s/3600%24,s/60%60,s%60],n=['दिन','घंटे','मिनट','सेकंड'];
+ document.getElementById('count').innerHTML=v.map((x,i)=>`<div><b>${x|0}</b>${n[i]}</div>`).join('');
+}
+tick();setInterval(tick,1000);
+
+for(let i=0;i<22;i++){const p=document.createElement('i');p.className='petal';
+ p.style.cssText=`left:${Math.random()*100}%;background:${['#f2a51a','#e8456b','#ff8fa8'][i%3]};animation-duration:${7+Math.random()*7}s;animation-delay:-${Math.random()*12}s`;
+ document.body.appendChild(p)}
+
+const art=document.querySelector('#stage svg');
+function play(){art.classList.remove('play');void art.getBoundingClientRect();art.classList.add('play')}
+document.getElementById('again').onclick=e=>{e.preventDefault();play()};
+const io=new IntersectionObserver(l=>l.forEach(e=>e.target.classList.toggle('in',e.isIntersecting)),{threshold:.1});
+document.querySelectorAll('.day,.scene>*:not(.road),section>h2,section>h3').forEach(x=>{x.classList.add('rv');io.observe(x)});
+document.getElementById('shower').onclick=e=>{e.preventDefault();for(let i=0;i<50;i++){const p=document.createElement('i');p.className='petal';
+p.style.cssText=`left:${Math.random()*100}%;background:${['#f06292','#ffb74d','#e0366f'][i%3]};animation:fall ${2+Math.random()*3}s ${Math.random()}s linear both`;
+document.body.appendChild(p);setTimeout(()=>p.remove(),6500)}};
+</script>
+</body>
+</html>
